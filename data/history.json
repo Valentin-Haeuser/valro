@@ -4063,6 +4063,58 @@
         "health",
         "intervention"
       ]
+    },
+    {
+      "id": "10.1155/np/6307372",
+      "doi": "10.1155/np/6307372",
+      "date": "2026-11-30",
+      "topic": "learning",
+      "title": "The Sleep-Aging-Motor Memory Triad: A Systematic Review of Task-Dependent Consolidation and Neuroplasticity.",
+      "role": "lead",
+      "keywords": [
+        "sleep",
+        "aging",
+        "motor",
+        "memory",
+        "triad",
+        "dependent",
+        "consolidation",
+        "neuroplasticity"
+      ]
+    },
+    {
+      "id": "10.3389/fpsyg.2026.1920074",
+      "doi": "10.3389/fpsyg.2026.1920074",
+      "date": "2026-11-30",
+      "topic": "learning",
+      "title": "Acoustic spectral feedback in vocal learning: a systematic review of psychological mechanisms and skill outcomes.",
+      "role": "short",
+      "keywords": [
+        "acoustic",
+        "spectral",
+        "feedback",
+        "vocal",
+        "learning",
+        "psychological",
+        "mechanisms",
+        "skill"
+      ]
+    },
+    {
+      "id": "10.1080/09297049.2026.2634751",
+      "doi": "10.1080/09297049.2026.2634751",
+      "date": "2026-11-30",
+      "topic": "learning",
+      "title": "[Formula: see text] Behavioral attention and academic achievement: a comprehensive meta-analysis.",
+      "role": "short",
+      "keywords": [
+        "formula",
+        "behavioral",
+        "attention",
+        "academic",
+        "achievement",
+        "comprehensive"
+      ]
     }
   ]
 }
