@@ -4115,6 +4115,57 @@
         "achievement",
         "comprehensive"
       ]
+    },
+    {
+      "id": "10.1186/s12879-025-12148-y",
+      "doi": "10.1186/s12879-025-12148-y",
+      "date": "2026-12-01",
+      "topic": "environment",
+      "title": "Indoor air pollution exposure and acute respiratory infection among under-five children in low- and middle-income countries: a systematic review and meta-analysis of epidemiological studies.",
+      "role": "lead",
+      "keywords": [
+        "indoor",
+        "pollution",
+        "exposure",
+        "acute",
+        "respiratory",
+        "infection",
+        "under",
+        "middle",
+        "income",
+        "countries",
+        "epidemiological"
+      ]
+    },
+    {
+      "id": "10.1093/cvr/cvag136",
+      "doi": "10.1093/cvr/cvag136",
+      "date": "2026-12-01",
+      "topic": "environment",
+      "title": "Air quality and health implications of exposure to ultrafine particle pollution",
+      "role": "short",
+      "keywords": [
+        "quality",
+        "health",
+        "implications",
+        "exposure",
+        "ultrafine",
+        "particle",
+        "pollution"
+      ]
+    },
+    {
+      "id": "10.1002/ohn.70094",
+      "doi": "10.1002/ohn.70094",
+      "date": "2026-12-01",
+      "topic": "environment",
+      "title": "Auditory Symptoms Among Musicians: A Systematic Review and Meta-analysis.",
+      "role": "short",
+      "keywords": [
+        "auditory",
+        "symptoms",
+        "musicians"
+      ]
     }
   ]
 }
