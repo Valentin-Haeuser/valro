@@ -4166,6 +4166,55 @@
         "symptoms",
         "musicians"
       ]
+    },
+    {
+      "id": "10.1186/s13643-026-03317-4",
+      "doi": "10.1186/s13643-026-03317-4",
+      "date": "2026-12-03",
+      "topic": "time",
+      "title": "Insufficient physical activity and its associated factors among adults in Eastern African countries: a systematic review and meta-analysis.",
+      "role": "lead",
+      "keywords": [
+        "insufficient",
+        "physical",
+        "activity",
+        "factors",
+        "eastern",
+        "african",
+        "countries"
+      ]
+    },
+    {
+      "id": "10.1123/jpah.2025-0359",
+      "doi": "10.1123/jpah.2025-0359",
+      "date": "2026-12-03",
+      "topic": "time",
+      "title": "Associations Between the Built Environment and Physical Activity in Urban Asia: A Systematic Review.",
+      "role": "short",
+      "keywords": [
+        "built",
+        "environment",
+        "physical",
+        "activity",
+        "urban"
+      ]
+    },
+    {
+      "id": "10.35371/aoem.2026.38.e31",
+      "doi": "10.35371/aoem.2026.38.e31",
+      "date": "2026-12-03",
+      "topic": "time",
+      "title": "The association between commute time and both presenteeism and absenteeism: a cross-sectional analysis of the 6th Korean Working Conditions Survey",
+      "role": "short",
+      "keywords": [
+        "commute",
+        "presenteeism",
+        "absenteeism",
+        "korean",
+        "working",
+        "conditions",
+        "survey"
+      ]
     }
   ]
 }
