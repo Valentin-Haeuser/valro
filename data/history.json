@@ -4215,6 +4215,66 @@
         "conditions",
         "survey"
       ]
+    },
+    {
+      "id": "10.1016/j.gerinurse.2026.104167",
+      "doi": "10.1016/j.gerinurse.2026.104167",
+      "date": "2026-12-04",
+      "topic": "relationships",
+      "title": "Comparative effects of different interventions on loneliness, social support, and depression in older adults: A network meta-analysis of randomized controlled trials.",
+      "role": "lead",
+      "keywords": [
+        "comparative",
+        "different",
+        "interventions",
+        "loneliness",
+        "social",
+        "support",
+        "depression",
+        "older",
+        "network",
+        "trials"
+      ]
+    },
+    {
+      "id": "10.1080/02701367.2026.2623652",
+      "doi": "10.1080/02701367.2026.2623652",
+      "date": "2026-12-04",
+      "topic": "relationships",
+      "title": "Social Network Intervention in Physical Education Classes Through Social Support to Promote Physical Activity and Reduce Screen Time in Adolescents: A Cluster Randomized Controlled Trial.",
+      "role": "short",
+      "keywords": [
+        "social",
+        "network",
+        "intervention",
+        "physical",
+        "education",
+        "classes",
+        "through",
+        "support",
+        "promote",
+        "activity",
+        "reduce",
+        "screen",
+        "adolescents",
+        "cluster"
+      ]
+    },
+    {
+      "id": "10.3389/fpubh.2025.1688239",
+      "doi": "10.3389/fpubh.2025.1688239",
+      "date": "2026-12-04",
+      "topic": "relationships",
+      "title": "Social isolation and anxiety disorders during COVID-19: a systematic review.",
+      "role": "short",
+      "keywords": [
+        "social",
+        "isolation",
+        "anxiety",
+        "disorders",
+        "during",
+        "covid"
+      ]
     }
   ]
 }
