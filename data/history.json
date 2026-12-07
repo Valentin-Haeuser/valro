@@ -4275,6 +4275,68 @@
         "during",
         "covid"
       ]
+    },
+    {
+      "id": "10.3389/fpubh.2026.1766438",
+      "doi": "10.3389/fpubh.2026.1766438",
+      "date": "2026-12-07",
+      "topic": "sleep",
+      "title": "Network meta-analysis and dose-response analysis of exercise on sleep quality and BMI in obese populations.",
+      "role": "lead",
+      "keywords": [
+        "network",
+        "response",
+        "exercise",
+        "sleep",
+        "quality",
+        "obese",
+        "populations"
+      ]
+    },
+    {
+      "id": "10.1093/sleep/zsag206",
+      "doi": "10.1093/sleep/zsag206",
+      "date": "2026-12-07",
+      "topic": "sleep",
+      "title": "Commonly experienced acute and cumulative 8-hour sleep loss differentially affect simulated driving during a night-time to early-morning commute: a randomized controlled crossover trial.",
+      "role": "short",
+      "keywords": [
+        "commonly",
+        "experienced",
+        "acute",
+        "cumulative",
+        "sleep",
+        "differentially",
+        "affect",
+        "simulated",
+        "driving",
+        "during",
+        "night",
+        "early",
+        "morning",
+        "commute",
+        "crossover"
+      ]
+    },
+    {
+      "id": "10.1093/sleep/zsag216",
+      "doi": "10.1093/sleep/zsag216",
+      "date": "2026-12-07",
+      "topic": "sleep",
+      "title": "Objective, but not self-reported, short sleep duration increases mortality risk in adults with insomnia symptoms: the Wisconsin Sleep Cohort",
+      "role": "short",
+      "keywords": [
+        "objective",
+        "reported",
+        "short",
+        "sleep",
+        "duration",
+        "increases",
+        "mortality",
+        "insomnia",
+        "symptoms",
+        "wisconsin"
+      ]
     }
   ]
 }
