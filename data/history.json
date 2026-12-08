@@ -4337,6 +4337,68 @@
         "symptoms",
         "wisconsin"
       ]
+    },
+    {
+      "id": "10.3389/fpubh.2025.1608937",
+      "doi": "10.3389/fpubh.2025.1608937",
+      "date": "2026-12-08",
+      "topic": "productivity",
+      "title": "A meta-analysis of the dose-response relationship between aerobic exercise and executive function in children.",
+      "role": "lead",
+      "keywords": [
+        "response",
+        "aerobic",
+        "exercise",
+        "executive",
+        "function"
+      ]
+    },
+    {
+      "id": "10.1016/j.ijpsycho.2026.113457",
+      "doi": "10.1016/j.ijpsycho.2026.113457",
+      "date": "2026-12-08",
+      "topic": "productivity",
+      "title": "Working memory training reduces neural responses to negative stimuli during distraction in emotion regulation in 6-7-year-old children: Evidence from event-related potentials.",
+      "role": "short",
+      "keywords": [
+        "working",
+        "memory",
+        "training",
+        "reduces",
+        "neural",
+        "responses",
+        "negative",
+        "stimuli",
+        "during",
+        "distraction",
+        "emotion",
+        "regulation",
+        "event",
+        "related",
+        "potentials"
+      ]
+    },
+    {
+      "id": "10.1038/s41398-026-04331-9",
+      "doi": "10.1038/s41398-026-04331-9",
+      "date": "2026-12-08",
+      "topic": "productivity",
+      "title": "Comparative efficacy of non-pharmacological interventions on executive function and attentional control in children and adolescents with ADHD: a Bayesian network meta-analysis based on task-based cognitive outcomes.",
+      "role": "short",
+      "keywords": [
+        "comparative",
+        "efficacy",
+        "pharmacological",
+        "interventions",
+        "executive",
+        "function",
+        "attentional",
+        "control",
+        "adolescents",
+        "bayesian",
+        "network",
+        "cognitive"
+      ]
     }
   ]
 }
