@@ -4519,6 +4519,62 @@
         "economics",
         "perspective"
       ]
+    },
+    {
+      "id": "10.3389/fpubh.2026.1964033",
+      "doi": "10.3389/fpubh.2026.1964033",
+      "date": "2026-12-11",
+      "topic": "psychology",
+      "title": "Effectiveness of nursing interventions based on the integrated theory of health behavior change for chronic disease patients: a systematic review and meta-analysis of randomized controlled trials.",
+      "role": "lead",
+      "keywords": [
+        "effectiveness",
+        "nursing",
+        "interventions",
+        "integrated",
+        "theory",
+        "health",
+        "behavior",
+        "change",
+        "chronic",
+        "disease",
+        "trials"
+      ]
+    },
+    {
+      "id": "10.1016/j.neubiorev.2026.106708",
+      "doi": "10.1016/j.neubiorev.2026.106708",
+      "date": "2026-12-11",
+      "topic": "psychology",
+      "title": "Rethinking the link between cognitive control and emotion regulation: A meta-analytic review.",
+      "role": "short",
+      "keywords": [
+        "rethinking",
+        "cognitive",
+        "control",
+        "emotion",
+        "regulation",
+        "analytic"
+      ]
+    },
+    {
+      "id": "10.1007/s10964-026-02419-5",
+      "doi": "10.1007/s10964-026-02419-5",
+      "date": "2026-12-11",
+      "topic": "psychology",
+      "title": "Associations Between Protective Factors and Prosocial Behaviors Among Children and Adolescents with Childhood Maltreatment: A Three-level Meta-Analysis.",
+      "role": "short",
+      "keywords": [
+        "protective",
+        "factors",
+        "prosocial",
+        "behaviors",
+        "adolescents",
+        "childhood",
+        "maltreatment",
+        "three",
+        "level"
+      ]
     }
   ]
 }
