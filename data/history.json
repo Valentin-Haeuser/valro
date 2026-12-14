@@ -4575,6 +4575,67 @@
         "three",
         "level"
       ]
+    },
+    {
+      "id": "10.1371/journal.pone.0350119",
+      "doi": "10.1371/journal.pone.0350119",
+      "date": "2026-12-14",
+      "topic": "learning",
+      "title": "A systematic review and meta-analysis on achievement emotions, working memory and student-teacher relationship during second language learning in primary school.",
+      "role": "lead",
+      "keywords": [
+        "achievement",
+        "emotions",
+        "working",
+        "memory",
+        "student",
+        "teacher",
+        "during",
+        "second",
+        "language",
+        "learning",
+        "primary",
+        "school"
+      ]
+    },
+    {
+      "id": "10.1111/aphw.70188",
+      "doi": "10.1111/aphw.70188",
+      "date": "2026-12-14",
+      "topic": "learning",
+      "title": "The effect of a stress mindset intervention on academic motivation among junior high school students.",
+      "role": "short",
+      "keywords": [
+        "stress",
+        "mindset",
+        "intervention",
+        "academic",
+        "motivation",
+        "junior",
+        "school",
+        "students"
+      ]
+    },
+    {
+      "id": "10.1111/jsr.70386",
+      "doi": "10.1111/jsr.70386",
+      "date": "2026-12-14",
+      "topic": "learning",
+      "title": "Sodium Oxybate Alters Sleep Architecture and Reduces Emotional Selectivity in Memory-Related Responses.",
+      "role": "short",
+      "keywords": [
+        "sodium",
+        "oxybate",
+        "alters",
+        "sleep",
+        "architecture",
+        "reduces",
+        "emotional",
+        "selectivity",
+        "memory",
+        "related",
+        "responses"
+      ]
     }
   ]
 }
