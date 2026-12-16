@@ -4691,6 +4691,65 @@
         "years",
         "comprehensive"
       ]
+    },
+    {
+      "id": "10.1186/s12917-026-05586-6",
+      "doi": "10.1186/s12917-026-05586-6",
+      "date": "2026-12-16",
+      "topic": "nutrition",
+      "title": "Can black soldier fly larvae (Hermetia illucens) be utilized by ruminants? a meta-analysis of performance, digestibility, and rumen fermentation responses.",
+      "role": "lead",
+      "keywords": [
+        "black",
+        "soldier",
+        "larvae",
+        "hermetia",
+        "illucens",
+        "utilized",
+        "ruminants",
+        "performance",
+        "digestibility",
+        "rumen",
+        "fermentation",
+        "responses"
+      ]
+    },
+    {
+      "id": "10.3390/nu17243845",
+      "doi": "10.3390/nu17243845",
+      "date": "2026-12-16",
+      "topic": "nutrition",
+      "title": "Impact of Dietary Patterns on Skeletal Health: A Systematic Review and Meta-Analysis of Bone Mineral Density, Fracture, Bone Turnover Markers, and Nutritional Status.",
+      "role": "short",
+      "keywords": [
+        "dietary",
+        "patterns",
+        "skeletal",
+        "health",
+        "mineral",
+        "density",
+        "fracture",
+        "turnover",
+        "markers",
+        "nutritional",
+        "status"
+      ]
+    },
+    {
+      "id": "10.1371/journal.pone.0341825",
+      "doi": "10.1371/journal.pone.0341825",
+      "date": "2026-12-16",
+      "topic": "nutrition",
+      "title": "The associations of dietary exposure to selected food additives with dietary patterns and overweight",
+      "role": "short",
+      "keywords": [
+        "dietary",
+        "exposure",
+        "selected",
+        "additives",
+        "patterns",
+        "overweight"
+      ]
     }
   ]
 }
