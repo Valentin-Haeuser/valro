@@ -4750,6 +4750,64 @@
         "patterns",
         "overweight"
       ]
+    },
+    {
+      "id": "10.1136/bmjopen-2025-112520",
+      "doi": "10.1136/bmjopen-2025-112520",
+      "date": "2026-12-18",
+      "topic": "relationships",
+      "title": "Caregiver experiences of social isolation and loneliness in chronic kidney disease: systematic review of qualitative studies.",
+      "role": "lead",
+      "keywords": [
+        "caregiver",
+        "experiences",
+        "social",
+        "isolation",
+        "loneliness",
+        "chronic",
+        "kidney",
+        "disease",
+        "qualitative"
+      ]
+    },
+    {
+      "id": "10.1016/j.clnesp.2026.103375",
+      "doi": "10.1016/j.clnesp.2026.103375",
+      "date": "2026-12-18",
+      "topic": "relationships",
+      "title": "Follow-up associations between social support, physical activity and Mediterranean diet adherence in a digital intervention study: The CREDITS4HEALTH trial.",
+      "role": "short",
+      "keywords": [
+        "follow",
+        "social",
+        "support",
+        "physical",
+        "activity",
+        "mediterranean",
+        "adherence",
+        "digital",
+        "intervention",
+        "credits",
+        "health"
+      ]
+    },
+    {
+      "id": "10.1136/bmjment-2025-302197",
+      "doi": "10.1136/bmjment-2025-302197",
+      "date": "2026-12-18",
+      "topic": "relationships",
+      "title": "Effects of a mindfulness-based intervention versus a social contact control in alleviating loneliness among older adults: a randomised controlled trial.",
+      "role": "short",
+      "keywords": [
+        "mindfulness",
+        "intervention",
+        "social",
+        "contact",
+        "control",
+        "alleviating",
+        "loneliness",
+        "older"
+      ]
     }
   ]
 }
