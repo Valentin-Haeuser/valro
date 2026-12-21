@@ -4808,6 +4808,53 @@
         "loneliness",
         "older"
       ]
+    },
+    {
+      "id": "10.1002/14651858.cd016216.pub2",
+      "doi": "10.1002/14651858.cd016216.pub2",
+      "date": "2026-12-21",
+      "topic": "sleep",
+      "title": "Medical cannabis for the treatment of insomnia.",
+      "role": "lead",
+      "keywords": [
+        "medical",
+        "cannabis",
+        "treatment",
+        "insomnia"
+      ]
+    },
+    {
+      "id": "10.1016/j.jad.2026.121320",
+      "doi": "10.1016/j.jad.2026.121320",
+      "date": "2026-12-21",
+      "topic": "sleep",
+      "title": "Explore the impact of sleep-related factors on anxiety in adolescents: A meta-analysis of cross-sectional, longitudinal and RCT studies.",
+      "role": "short",
+      "keywords": [
+        "explore",
+        "sleep",
+        "related",
+        "factors",
+        "anxiety",
+        "adolescents"
+      ]
+    },
+    {
+      "id": "10.1016/j.sleep.2026.109332",
+      "doi": "10.1016/j.sleep.2026.109332",
+      "date": "2026-12-21",
+      "topic": "sleep",
+      "title": "The effect of physical activity timing on insomnia and sleep quality: a randomized cross-over trial in older adults.",
+      "role": "short",
+      "keywords": [
+        "physical",
+        "activity",
+        "timing",
+        "insomnia",
+        "sleep",
+        "quality",
+        "older"
+      ]
     }
   ]
 }
