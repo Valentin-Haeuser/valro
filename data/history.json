@@ -4855,6 +4855,70 @@
         "quality",
         "older"
       ]
+    },
+    {
+      "id": "10.1007/s00394-026-03926-8",
+      "doi": "10.1007/s00394-026-03926-8",
+      "date": "2026-12-22",
+      "topic": "productivity",
+      "title": "Comparable improvements in selective, but not sustained, attention in response to a multi-ingredient nootropic formulation when compared with caffeine.",
+      "role": "lead",
+      "keywords": [
+        "comparable",
+        "improvements",
+        "selective",
+        "sustained",
+        "attention",
+        "response",
+        "multi",
+        "ingredient",
+        "nootropic",
+        "formulation",
+        "compared",
+        "caffeine"
+      ]
+    },
+    {
+      "id": "10.1016/j.tmaid.2026.103008",
+      "doi": "10.1016/j.tmaid.2026.103008",
+      "date": "2026-12-22",
+      "topic": "productivity",
+      "title": "A randomized controlled trial of mild hyperbaric oxygen therapy on cognitive performance and sleep quality in healthy young adults at high altitude: Exploratory functional near-infrared spectroscopy study.",
+      "role": "short",
+      "keywords": [
+        "hyperbaric",
+        "oxygen",
+        "therapy",
+        "cognitive",
+        "performance",
+        "sleep",
+        "quality",
+        "healthy",
+        "young",
+        "altitude",
+        "exploratory",
+        "functional",
+        "infrared",
+        "spectroscopy"
+      ]
+    },
+    {
+      "id": "10.1016/j.jad.2026.122692",
+      "doi": "10.1016/j.jad.2026.122692",
+      "date": "2026-12-22",
+      "topic": "productivity",
+      "title": "MBCT improves working memory and sustained attention in generalized anxiety disorder: A randomized controlled trial.",
+      "role": "short",
+      "keywords": [
+        "improves",
+        "working",
+        "memory",
+        "sustained",
+        "attention",
+        "generalized",
+        "anxiety",
+        "disorder"
+      ]
     }
   ]
 }
