@@ -4919,6 +4919,59 @@
         "anxiety",
         "disorder"
       ]
+    },
+    {
+      "id": "10.3389/fpubh.2026.1988999",
+      "doi": "10.3389/fpubh.2026.1988999",
+      "date": "2026-12-23",
+      "topic": "body",
+      "title": "Physical activity and sedentary behaviour interventions before and after retirement: a systematic review of behavioural and health outcomes.",
+      "role": "lead",
+      "keywords": [
+        "physical",
+        "activity",
+        "sedentary",
+        "behaviour",
+        "interventions",
+        "before",
+        "after",
+        "retirement",
+        "behavioural",
+        "health"
+      ]
+    },
+    {
+      "id": "10.1111/dom.71511",
+      "doi": "10.1111/dom.71511",
+      "date": "2026-12-23",
+      "topic": "body",
+      "title": "Association Between Weight Loss on Incretin-Based Therapy and Cardiovascular Outcomes and Mortality: A Systematic Review and Meta-Regression.",
+      "role": "short",
+      "keywords": [
+        "weight",
+        "incretin",
+        "therapy",
+        "cardiovascular",
+        "mortality",
+        "regression"
+      ]
+    },
+    {
+      "id": "10.1016/j.jacc.2025.10.068",
+      "doi": "10.1016/j.jacc.2025.10.068",
+      "date": "2026-12-23",
+      "topic": "body",
+      "title": "Blood Pressure Levels and Outcomes in Type 2 Diabetes: Dose-Response Meta-Analysis of 5.87 Million Cohort Participants.",
+      "role": "short",
+      "keywords": [
+        "blood",
+        "pressure",
+        "levels",
+        "diabetes",
+        "response",
+        "million",
+        "participants"
+      ]
     }
   ]
 }
