@@ -5087,6 +5087,55 @@
         "language",
         "education"
       ]
+    },
+    {
+      "id": "10.1016/j.jacc.2025.11.055",
+      "doi": "10.1016/j.jacc.2025.11.055",
+      "date": "2026-12-29",
+      "topic": "environment",
+      "title": "Short-Term PM2.5 Exposure and Cardiovascular Mortality: A Global Exposure-Response Analysis to Inform Alert Thresholds.",
+      "role": "lead",
+      "keywords": [
+        "short",
+        "exposure",
+        "cardiovascular",
+        "mortality",
+        "global",
+        "response",
+        "inform",
+        "alert",
+        "thresholds"
+      ]
+    },
+    {
+      "id": "10.1186/s12877-026-08329-2",
+      "doi": "10.1186/s12877-026-08329-2",
+      "date": "2026-12-29",
+      "topic": "environment",
+      "title": "Indoor air pollution and cognitive health in older adults: a systematic review and meta-analysis.",
+      "role": "short",
+      "keywords": [
+        "indoor",
+        "pollution",
+        "cognitive",
+        "health",
+        "older"
+      ]
+    },
+    {
+      "id": "10.1515/reveh-2026-0032",
+      "doi": "10.1515/reveh-2026-0032",
+      "date": "2026-12-29",
+      "topic": "environment",
+      "title": "Association between long-term exposure to air pollution and blood pressure in children: an updated systematic review and meta-analysis.",
+      "role": "short",
+      "keywords": [
+        "exposure",
+        "pollution",
+        "blood",
+        "pressure",
+        "updated"
+      ]
     }
   ]
 }
