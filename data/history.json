@@ -5136,6 +5136,56 @@
         "pressure",
         "updated"
       ]
+    },
+    {
+      "id": "10.1016/j.clnesp.2026.105017",
+      "doi": "10.1016/j.clnesp.2026.105017",
+      "date": "2026-12-30",
+      "topic": "nutrition",
+      "title": "Mediterranean diet and metabolic outcomes in nafld/masld: A systematic review and meta-analysis of randomized controlled trials.",
+      "role": "lead",
+      "keywords": [
+        "mediterranean",
+        "metabolic",
+        "nafld",
+        "masld",
+        "trials"
+      ]
+    },
+    {
+      "id": "10.1037/hea0001628",
+      "doi": "10.1037/hea0001628",
+      "date": "2026-12-30",
+      "topic": "nutrition",
+      "title": "Ultra-processed food consumption and frailty in older adults: A systematic review and meta-analysis.",
+      "role": "short",
+      "keywords": [
+        "ultra",
+        "processed",
+        "consumption",
+        "frailty",
+        "older"
+      ]
+    },
+    {
+      "id": "10.1097/jom.0000000000003728",
+      "doi": "10.1097/jom.0000000000003728",
+      "date": "2026-12-30",
+      "topic": "nutrition",
+      "title": "Effectiveness of a Workplace Web-based Multi-component Intervention on Lifestyle, Health, and Work Productivity in Beauty Consultants: A Randomized Controlled Trial.",
+      "role": "short",
+      "keywords": [
+        "effectiveness",
+        "workplace",
+        "multi",
+        "component",
+        "intervention",
+        "lifestyle",
+        "health",
+        "productivity",
+        "beauty",
+        "consultants"
+      ]
     }
   ]
 }
