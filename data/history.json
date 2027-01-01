@@ -5186,6 +5186,58 @@
         "beauty",
         "consultants"
       ]
+    },
+    {
+      "id": "10.1177/09567976261427747",
+      "doi": "10.1177/09567976261427747",
+      "date": "2027-01-01",
+      "topic": "relationships",
+      "title": "How Does Turning to AI for Companionship Predict Loneliness and Vice Versa?",
+      "role": "lead",
+      "keywords": [
+        "turning",
+        "companionship",
+        "predict",
+        "loneliness",
+        "versa"
+      ]
+    },
+    {
+      "id": "10.1093/scan/nsag015",
+      "doi": "10.1093/scan/nsag015",
+      "date": "2027-01-01",
+      "topic": "relationships",
+      "title": "Lonelier people feel less empathic despite intact neural empathy responses after meditation training.",
+      "role": "short",
+      "keywords": [
+        "lonelier",
+        "empathic",
+        "despite",
+        "intact",
+        "neural",
+        "empathy",
+        "responses",
+        "after",
+        "meditation",
+        "training"
+      ]
+    },
+    {
+      "id": "10.1093/geroni/igag127.2157",
+      "doi": "10.1093/geroni/igag127.2157",
+      "date": "2027-01-01",
+      "topic": "relationships",
+      "title": "Technology, Aging, Social Connectivity, and Loneliness: New Perspectives on Social Support",
+      "role": "short",
+      "keywords": [
+        "technology",
+        "aging",
+        "social",
+        "connectivity",
+        "loneliness",
+        "perspectives",
+        "support"
+      ]
     }
   ]
 }
